@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">首次解锁启动器</string>
+    <string name="enable_service">启用监听</string>
+    <string name="select_target">目标应用</string>
+    <string name="monitor_channel">解锁监听</string>
+    <string name="monitor_running">首次解锁监听中</string>
+    <string name="no_app_selected">未选择</string>
+</resources>
